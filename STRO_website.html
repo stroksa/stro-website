@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STRO | سترو</title>
+<meta name="description" content="STRO — عصائر، آيس كريم، سلطات فواكه وجرانولا.">
+<style>
+:root{--bg:#f8f7f2;--ink:#171717;--muted:#6e6e68;--card:#fff;--line:#e8e6de;--accent:#dcebd4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Tahoma",sans-serif}
+a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(248,247,242,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:31px;letter-spacing:.22em;font-weight:900;direction:ltr}.logo span{font-size:13px;letter-spacing:.08em;margin-right:10px;font-weight:700}
+nav{display:flex;gap:28px;font-size:14px;color:#45453f}nav a:hover{opacity:.55}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:70px 0}
+.hero-copy .eyebrow{font-size:13px;letter-spacing:.12em;color:var(--muted);margin-bottom:18px}.hero h1{font-size:clamp(58px,9vw,118px);line-height:.82;margin:0 0 26px;font-weight:950;letter-spacing:.08em;direction:ltr}.hero p{font-size:21px;line-height:1.8;max-width:520px;color:#4f4f49;margin:0 0 30px}
+.btn{display:inline-flex;padding:15px 23px;background:var(--ink);color:white;border-radius:999px;font-weight:700}.hero-art{height:500px;border-radius:38px;background:linear-gradient(145deg,#e7f0df,#d9e8d2);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.cup{width:190px;height:270px;background:rgba(255,255,255,.72);border:3px solid rgba(255,255,255,.9);border-radius:20px 20px 42px 42px;box-shadow:0 25px 60px rgba(0,0,0,.12);transform:rotate(-7deg);position:relative}.cup:before{content:"STRO";position:absolute;top:88px;left:0;right:0;text-align:center;font-size:30px;font-weight:900;letter-spacing:.18em;direction:ltr}.cup:after{content:"";position:absolute;top:-19px;left:12px;right:12px;height:20px;border-radius:15px;background:#fdfdfd}
+.orb{position:absolute;border-radius:50%;background:rgba(255,255,255,.5)}.o1{width:180px;height:180px;top:-50px;right:-35px}.o2{width:110px;height:110px;bottom:35px;left:25px}.o3{width:55px;height:55px;top:80px;left:70px}
+section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}.section-head h2{font-size:42px;margin:0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:25px;padding:18px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between}.pic{height:155px;border-radius:18px;background:linear-gradient(145deg,#f0f0e8,#dfe8d8);display:flex;align-items:center;justify-content:center;font-size:42px}.card h3{margin:17px 0 4px;font-size:18px}.card small{color:var(--muted)}
+.about{background:#171717;color:#fff;border-radius:40px;padding:65px}.about h2{font-size:52px;margin:0 0 20px;direction:ltr;letter-spacing:.08em}.about p{max-width:700px;color:#c9c9c2;line-height:2;font-size:18px}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:42px;margin:0}.cta p{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:45px 0}.hero-art{height:390px}.grid{grid-template-columns:1fr 1fr}.about{padding:40px}.section-head{display:block}.section-head p{margin-top:10px}.cta{display:block}.cta h2{font-size:34px}.foot{display:block}.foot div+div{margin-top:10px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero h1{font-size:72px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">STRO <span>سترو</span></div>
+  <nav><a href="#menu">المنيو</a><a href="#about">عن سترو</a><a href="#visit">الموقع</a></nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+  <div class="hero-copy">
+    <div class="eyebrow">FRESH • SIMPLE • STRO</div>
+    <h1>STRO</h1>
+    <p>طعم طازج، مكونات واضحة، وتجربة سريعة. سترو يقدم لك العصير والآيس كريم وسلطات الفواكه والجرانولا بطريقة بسيطة ولذيذة.</p>
+    <a class="btn" href="#menu">شوف المنيو ↓</a>
+  </div>
+  <div class="hero-art"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="cup"></div></div>
+</section>
+
+<section class="wrap" id="menu">
+  <div class="section-head"><div><h2>المنيو</h2></div><p>اختيارات سترو الأساسية</p></div>
+  <div class="grid">
+    <article class="card"><div class="pic">🍊</div><div><h3>العصائر</h3><small>طازجة ومحضّرة حسب الطلب</small></div></article>
+    <article class="card"><div class="pic">🍦</div><div><h3>آيس كريم</h3><small>بارد، كريمي، وخفيف</small></div></article>
+    <article class="card"><div class="pic">🍓</div><div><h3>سلطات فواكه</h3><small>تشكيلة فواكه طازجة</small></div></article>
+    <article class="card"><div class="pic">🥣</div><div><h3>جرانولا</h3><small>خيار خفيف ومقرمش</small></div></article>
+  </div>
+</section>
+
+<section class="wrap" id="about">
+  <div class="about">
+    <h2>STRO</h2>
+    <p>سترو علامة بسيطة ومباشرة. ما نحتاج نبالغ بالكلام: نركز على المنتج، شكله، طعمه، وسرعة تقديمه. الهوية خفيفة ونظيفة عشان تكون التجربة واضحة من أول نظرة.</p>
+  </div>
+</section>
+
+<section class="wrap" id="visit">
+  <div class="cta">
+    <div><h2>تعال سترو.</h2><p>أضف هنا موقع الكشك ورابط خرائط Google ورقم التواصل عند اعتماد البيانات النهائية.</p></div>
+    <a class="btn" href="#">الموقع على الخريطة</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><div>© 2026 STRO — سترو</div><div>عصائر • آيس كريم • فواكه • جرانولا</div></div></footer>
+</body>
+</html>
